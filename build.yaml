@@ -22,8 +22,10 @@
 include:
   - board: nice_nano_v2
     shield: orthosplit_left
+
   - board: nice_nano_v2
     shield: orthosplit_right
+    
   - board: nice_nano_v2
     shield: settings_reset
 

@@ -1,10 +1,5 @@
-/*
- * Copyright (c) 2020 Ryan Cross
- *
- * SPDX-License-Identifier: MIT
- */
 
-#include "orthosplit_right.dtsi"
+#include "orthosplit.dtsi"
 
 / {
     chosen {

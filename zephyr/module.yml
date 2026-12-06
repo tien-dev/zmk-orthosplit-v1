@@ -1,3 +1,10 @@
+# build:
+#   settings:
+#     board_root: .
+
+
+name: orthosplit
+
 build:
   settings:
-    board_root: .
+    board_root: ..
