@@ -2,7 +2,7 @@
 if SHIELD_ORTHOSPLIT_LEFT
 
 config ZMK_KEYBOARD_NAME
-    default "Ortholinear Split"
+    default "OrthoSplit"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
