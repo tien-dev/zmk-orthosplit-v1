@@ -14,6 +14,9 @@
         diode-direction = "col2row";
         wakeup-source;
 
+        debounce-press-ms = <5>;
+        debounce-release-ms = <5>;
+
         row-gpios =
             <&gpio0 0 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
             <&gpio0 1 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
