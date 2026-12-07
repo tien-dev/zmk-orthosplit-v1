@@ -1,15 +1,15 @@
-manifest:
-  defaults:
-    revision: v0.3
-  remotes:
-    - name: zmkfirmware
-      url-base: https://github.com/zmkfirmware
-  projects:
-    - name: zmk
-      remote: zmkfirmware
-      import: app/west.yml
-  self:
-    path: config
+# manifest:
+#   defaults:
+#     revision: v0.3
+#   remotes:
+#     - name: zmkfirmware
+#       url-base: https://github.com/zmkfirmware
+#   projects:
+#     - name: zmk
+#       remote: zmkfirmware
+#       import: app/west.yml
+#   self:
+#     path: config
 
 # manifest:
 #   remotes:
@@ -24,3 +24,27 @@ manifest:
 
 #   self:
 #     path: config
+
+
+
+manifest:
+  remotes:
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+
+    - name: tien-dev
+      url-base: https://github.com/tien-dev
+
+  projects:
+    - name: zmk
+      remote: zmkfirmware
+      revision: main
+      import: true
+
+    - name: zmk-orthosplit-v1
+      remote: tien-dev
+      revision: main
+      import: false
+
+  self:
+    path: config
