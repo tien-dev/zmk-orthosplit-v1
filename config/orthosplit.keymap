@@ -55,9 +55,10 @@
                 &trans &trans
 
                 &trans &kp GRAVE &kp TILDE &kp LBKT
-                &kp RBKT &kp LCURLY &kp RCURLY &kp PIPE
-                &kp COLON &kp DQT &kp LESS &kp GREATER
+                &kp RBKT &kp LBRC &kp RBRC &kp PIPE
+                &kp COLON &kp DQT &kp LT &kp GT
                 &trans &trans &trans
+
 
                 &trans &trans &trans &trans &trans
                 &trans &trans &trans &trans &trans
